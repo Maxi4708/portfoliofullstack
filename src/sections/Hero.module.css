@@ -1,0 +1,71 @@
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.greeting {
+    color: var(--color-primary);
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+    font-size: 1.125rem;
+}
+
+.name {
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 0.25rem;
+    color: var(--color-text);
+}
+
+.role {
+    font-size: 2.5rem;
+    color: transparent;
+    background: linear-gradient(to right, var(--color-primary), #a5a5a5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.description {
+    font-size: 1.25rem;
+    color: var(--color-secondary);
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--color-text);
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 2.5rem;
+    max-width: fit-content;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: #10b981;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.4);
+}
